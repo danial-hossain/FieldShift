@@ -2,7 +2,7 @@
 
 **NASA International Space Apps Challenge 2026**  
 **Challenge:** "Field Shift: Adapting Farms with NASA Data" (Bangladesh Event, 13–14 Nov 2026)  
-**Team:** Team Azoic, Dhaka (Danial Hossain [Lead], Md. Fazle Elahi Mahi [Presenter/storyteller], Nusrat Jahan Tuli [Designer], Noman Ahmed Tonmoy [Data scientist], Mustakim Musa [Developer], Abrar Ahmed Chy [Developer])  
+**Team:** Team Azoic, Dhaka (Danial Hossain [Lead], Md. Fazle Elahi Mahi [Presenter/storyteller], Nusrat Jahan Tuli [Designer] 
 **License:** Apache License 2.0 (see [LICENSE](LICENSE))  
 **Prior Work Disclosure:** Documented in [docs/PRIOR_WORK.md](docs/PRIOR_WORK.md)  
 **AI Disclosure:** Documented in [docs/AI_USE.md](docs/AI_USE.md)  
